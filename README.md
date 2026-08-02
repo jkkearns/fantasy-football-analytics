@@ -1,4 +1,4 @@
-# Rebel Nation Fantasy Football Analytics
+# Fantasy Football Analytics
 
 Personal, non-commercial analytics for multiple Yahoo Fantasy Football leagues.
 
